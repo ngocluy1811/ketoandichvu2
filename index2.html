@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thu Trang Accounting - Dịch Vụ Kế Toán Chuyên Nghiệp | Tư Vấn Thuế | Hoạch Toán Kế Toán</title>
+    <meta name="description" content="Dịch vụ kế toán chuyên nghiệp, tư vấn thuế, bảng tài khoản hoạch toán đầy đủ. Liên hệ Võ Thị Thu Trang - 0937739771">
+    <meta name="keywords" content="kế toán, thuế, dịch vụ kế toán, hoạch toán, bảng tài khoản, luật kế toán">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Floating Zalo Button */
+        .zalo-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9999;
+            background: linear-gradient(45deg, #0068ff, #0084ff);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 20px rgba(0, 104, 255, 0.4);
+            animation: bounce 2s infinite;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .zalo-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(0, 104, 255, 0.6);
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 8px 16px;
+            border-radius: 25px;
+        }
+
+        .nav-menu a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9)), 
+                        radial-gradient(circle at 20% 80%, rgba(255, 215, 0, 0.3) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="10" cy="10" r="1" fill="white" opacity="0.1"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="3s" repeatCount="indefinite"/></circle><circle cx="90" cy="20" r="1.5" fill="white" opacity="0.1"><animate attributeName="opacity" values="0.1;0.4;0.1" dur="2s" repeatCount="indefinite"/></circle><circle cx="20" cy="90" r="0.8" fill="white" opacity="0.1"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="4s" repeatCount="indefinite"/></circle></svg>');
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-weight: 800;
+            background: linear-gradient(45deg, #ffffff, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .hero .highlight {
+            background: linear-gradient(45deg, #ffd700, #ffed4e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 600;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 18px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            border: 2px solid transparent;
+        }
+
+        .cta-primary {
+            background: linear-gradient(45deg, #ffd700, #ffed4e);
+            color: #333;
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.3);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+        }
+
+        .cta-primary:hover {
+            box-shadow: 0 12px 35px rgba(255, 215, 0, 0.4);
+        }
+
+        .cta-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Stats Section */
+        .stats {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 80px 0;
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #ffd700;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Industry Info Section */
+        .industry-info {
+            padding: 100px 0;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            color: #333;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-title p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border: 1px solid #e1e8f0;
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+        }
+
+        .info-card h3 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .info-card i {
+            color: #667eea;
+            font-size: 2rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #e1e8f0;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 3.5rem;
+            color: #667eea;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .service-price {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* Accounting Chart Section */
+        .accounting-chart {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .chart-container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        .chart-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .chart-tab {
+            padding: 12px 24px;
+            background: #f8f9fa;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .chart-tab.active {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .chart-content {
+            display: none;
+        }
+
+        .chart-content.active {
+            display: block;
+        }
+
+        .account-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .account-table th,
+        .account-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #e1e8f0;
+        }
+
+        .account-table th {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            font-weight: 600;
+        }
+
+        .account-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .account-code {
+            font-weight: 600;
+            color: #667eea;
+            font-family: 'Courier New', monospace;
+        }
+
+        /* Laws Section */
+        .laws-section {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .laws-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .law-card {
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+            padding: 35px;
+            border-radius: 20px;
+            border-left: 5px solid #667eea;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+
+        .law-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+        }
+
+        .law-card h3 {
+            color: #333;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .law-card i {
+            color: #667eea;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 40px 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+
+        .feature-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* About Section */
+        .about {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 3rem;
+            color: #333;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .about-text p {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image .placeholder {
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 5rem;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: linear-gradient(145deg, #f8f9fa, #e9ecef);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            transform: translateX(10px);
+        }
+
+        .contact-item i {
+            font-size: 1.8rem;
+            margin-right: 20px;
+            color: #667eea;
+            width: 50px;
+        }
+
+        .contact-item:hover i {
+            color: white;
+        }
+
+        .zalo-item {
+            background: linear-gradient(45deg, #0068ff, #0084ff);
+            color: white;
+        }
+
+        .zalo-item:hover {
+            background: linear-gradient(45deg, #0084ff, #00a0ff);
+        }
+
+        .zalo-item i {
+            color: white;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 1.1rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 18px;
+            border: 2px solid #e1e8f0;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 25px;
+            color: #ffd700;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .footer-section p,
+        .footer-section li {
+            margin-bottom: 10px;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li::before {
+            content: '▶';
+            color: #ffd700;
+            margin-right: 10px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            background: #ffd700;
+            color: #333;
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .services-grid,
+            .info-grid,
+            .laws-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .chart-tabs {
+                flex-direction: column;
+            }
+
+            .account-table {
+                font-size: 0.9rem;
+            }
+
+            .account-table th,
+            .account-table td {
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease;
+        }
+
+        .slide-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease;
+        }
+
+        .slide-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(45deg, #764ba2, #667eea);
+        }
+    </style>
+</head>
+<body>
+<body>
+    <!-- Floating Zalo Button -->
+    <a href="https://zalo.me/0937739771" class="zalo-float" target="_blank" title="Chat với chúng tôi qua Zalo">
+        <i class="fab fa-zalo"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-calculator"></i>
+                Thu Trang Accounting
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Trang Chủ</a></li>
+                <li><a href="#services">Dịch Vụ</a></li>
+                <li><a href="#industry">Ngành Kế Toán</a></li>
+                <li><a href="#accounting-chart">Hoạch Toán</a></li>
+                <li><a href="#laws">Luật Thuế</a></li>
+                <li><a href="#about">Giới Thiệu</a></li>
+                <li><a href="#contact">Liên Hệ</a></li>
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Dịch Vụ Kế Toán <span class="highlight">Chuyên Nghiệp</span></h1>
+            <p class="subtitle">Đội ngũ <strong>Kế Toán Viên Chuyên Nghiệp</strong> với nhiều năm kinh nghiệm, cung cấp các giải pháp kế toán toàn diện, chính xác và đáng tin cậy cho doanh nghiệp của bạn</p>
+            <div class="cta-buttons">
+                <a href="https://zalo.me/0937739771" class="cta-button cta-primary" target="_blank">
+                    <i class="fab fa-zalo"></i> Chat Zalo Ngay
+                </a>
+                <a href="tel:0937739771" class="cta-button cta-secondary">
+                    <i class="fas fa-phone"></i> Gọi Ngay: 0937 739 771
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number" data-count="500">0</span>
+                <span class="stat-label">Khách Hàng Tin Tưởng</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="8">0</span>
+                <span class="stat-label">Năm Kinh Nghiệm</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="99">0</span>
+                <span class="stat-label">% Khách Hàng Hài Lòng</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="24">0</span>
+                <span class="stat-label">Giờ Hỗ Trợ/7 Ngày</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Info Section -->
+    <section id="industry" class="industry-info fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tổng Quan Ngành Kế Toán Dịch Vụ</h2>
+                <p>Hiểu rõ về ngành kế toán dịch vụ và tầm quan trọng của nó trong nền kinh tế</p>
+            </div>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><i class="fas fa-chart-pie"></i> Vai Trò Của Kế Toán</h3>
+                    <p><strong>Kế toán dịch vụ</strong> đóng vai trò cực kỳ quan trọng trong hệ thống kinh tế, giúp các doanh nghiệp quản lý tài chính hiệu quả, tuân thủ pháp luật và đưa ra các quyết định kinh doanh đúng đắn.</p>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li>✓ Quản lý và kiểm soát tài chính doanh nghiệp</li>
+                        <li>✓ Cung cấp thông tin cho việc ra quyết định</li>
+                        <li>✓ Tuân thủ các quy định pháp lý về thuế</li>
+                        <li>✓ Tối ưu hóa chi phí và tăng lợi nhuận</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-building"></i> Thị Trường Kế Toán Việt Nam</h3>
+                    <p>Thị trường dịch vụ kế toán Việt Nam đang phát triển mạnh mẽ với <strong>tốc độ tăng trưởng 15-20%/năm</strong>, đáp ứng nhu cầu ngày càng cao của các doanh nghiệp.</p>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li>✓ Hơn 800.000 doanh nghiệp đang hoạt động</li>
+                        <li>✓ Nhu cầu dịch vụ kế toán tăng 15-20%/năm</li>
+                        <li>✓ Xu hướng chuyển đổi số trong kế toán</li>
+                        <li>✓ Quy định pháp luật ngày càng nghiêm ngặt</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-users"></i> Đối Tượng Khách Hàng</h3>
+                    <p>Dịch vụ kế toán phục vụ đa dạng các đối tượng từ doanh nghiệp nhỏ đến tập đoàn lớn, mỗi loại hình có những nhu cầu riêng biệt.</p>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li>✓ Doanh nghiệp vừa và nhỏ (SME)</li>
+                        <li>✓ Công ty TNHH, cổ phần</li>
+                        <li>✓ Hộ kinh doanh cá thể</li>
+                        <li>✓ Tổ chức phi lợi nhuận</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-laptop"></i> Xu Hướng Công Nghệ</h3>
+                    <p>Ngành kế toán đang trải qua cuộc cách mạng số với việc áp dụng AI, Machine Learning và các công nghệ hiện đại.</p>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li>✓ Phần mềm kế toán tự động hóa</li>
+                        <li>✓ Hóa đơn điện tử bắt buộc</li>
+                        <li>✓ Báo cáo tài chính trực tuyến</li>
+                        <li>✓ AI hỗ trợ phân tích dữ liệu</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Dịch Vụ Của Chúng Tôi</h2>
+                <p>Cung cấp đầy đủ các dịch vụ kế toán từ cơ bản đến nâng cao với mức phí cạnh tranh</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-file-invoice service-icon"></i>
+                    <h3>Kế Toán Tổng Hợp</h3>
+                    <p>Lập báo cáo tài chính, báo cáo thuế, quản lý sổ sách kế toán đầy đủ theo quy định pháp luật. Xử lý mọi nghiệp vụ phát sinh trong quá trình hoạt động.</p>
+                    <div class="service-price">Từ 1.500.000đ/tháng</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-calculator service-icon"></i>
+                    <h3>Khai Báo Thuế</h3>
+                    <p>Khai báo thuế VAT, thuế TNCN, thuế TNDN và các loại thuế khác đúng hạn, chính xác. Tư vấn tối ưu hóa nghĩa vụ thuế hợp pháp.</p>
+                    <div class="service-price">Từ 800.000đ/tháng</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-chart-line service-icon"></i>
+                    <h3>Báo Cáo Tài Chính</h3>
+                    <p>Lập báo cáo tài chính theo chuẩn mực kế toán Việt Nam và quốc tế. Phân tích tình hình tài chính và đưa ra các khuyến nghị.</p>
+                    <div class="service-price">Từ 2.000.000đ/lần</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-briefcase service-icon"></i>
+                    <h3>Thành Lập Doanh Nghiệp</h3>
+                    <p>Hỗ trợ thủ tục thành lập công ty, đăng ký kinh doanh, xin giấy phép hoạt động. Tư vấn loại hình doanh nghiệp phù hợp.</p>
+                    <div class="service-price">Từ 1.200.000đ</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-users service-icon"></i>
+                    <h3>Tính Lương - Bảo Hiểm</h3>
+                    <p>Tính lương, làm hồ sơ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho nhân viên. Quản lý hồ sơ lao động.</p>
+                    <div class="service-price">Từ 500.000đ/tháng</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-laptop service-icon"></i>
+                    <h3>Kế Toán Điện Tử</h3>
+                    <p>Triển khai hệ thống kế toán điện tử, hóa đơn điện tử cho doanh nghiệp. Đào tạo sử dụng phần mềm kế toán.</p>
+                    <div class="service-price">Từ 3.000.000đ</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-search service-icon"></i>
+                    <h3>Kiểm Toán Nội Bộ</h3>
+                    <p>Kiểm tra, đánh giá hệ thống kiểm soát nội bộ và quy trình tài chính. Phát hiện rủi ro và đưa ra giải pháp cải thiện.</p>
+                    <div class="service-price">Từ 5.000.000đ/lần</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-graduation-cap service-icon"></i>
+                    <h3>Đào Tạo Kế Toán</h3>
+                    <p>Đào tạo nghiệp vụ kế toán, hướng dẫn sử dụng phần mềm kế toán. Nâng cao trình độ cho đội ngũ kế toán doanh nghiệp.</p>
+                    <div class="service-price">Từ 2.000.000đ/khóa</div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-handshake service-icon"></i>
+                    <h3>Tư Vấn Tài Chính</h3>
+                    <p>Tư vấn chiến lược tài chính, tối ưu hóa thuế, quản lý dòng tiền. Phân tích khả năng sinh lời và rủi ro đầu tư.</p>
+                    <div class="service-price">Từ 3.000.000đ/dự án</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Về Thu Trang Accounting</h2>
+                    <p><strong>Chủ sở hữu:</strong> Võ Thị Thu Trang</p>
+                    <p>Với nhiều năm kinh nghiệm, cụ thể là gần 20 năm kinh nghiệm trong lĩnh vực kế toán và tài chính, chúng tôi cam kết mang đến cho khách hàng những dịch vụ chất lượng cao nhất.</p>
+                    <p>Đội ngũ kế toán viên chuyên nghiệp, được đào tạo bài bản và có chứng chỉ hành nghề kế toán. Chúng tôi luôn cập nhật những thay đổi mới nhất về luật thuế và kế toán.</p>
+                    <p><strong>Cam kết:</strong></p>
+                    <ul style="margin-left: 20px; color: #666;">
+                        <li>Bảo mật thông tin tuyệt đối</li>
+                        <li>Chính xác 100% trong mọi báo cáo</li>
+                        <li>Hỗ trợ 24/7 khi khách hàng cần</li>
+                        <li>Giá cả cạnh tranh, minh bạch</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div style="width: 100%; height: 400px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem;">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">Tại Sao Chọn Chúng Tôi?</h2>
+                <p style="color: rgba(255,255,255,0.9);">Những ưu điểm vượt trội mà chúng tôi mang lại</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-clock feature-icon"></i>
+                    <h3>Nhanh Chóng</h3>
+                    <p>Xử lý hồ sơ nhanh chóng, đúng thời hạn quy định</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt feature-icon"></i>
+                    <h3>Bảo Mật</h3>
+                    <p>Cam kết bảo mật thông tin khách hàng tuyệt đối</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-medal feature-icon"></i>
+                    <h3>Chuyên Nghiệp</h3>
+                    <p>Đội ngũ có kinh nghiệm và chứng chỉ hành nghề</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset feature-icon"></i>
+                    <h3>Hỗ Trợ 24/7</h3>
+                    <p>Luôn sẵn sàng tư vấn và hỗ trợ khách hàng</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Liên Hệ Với Chúng Tôi</h2>
+                <p>Hãy để chúng tôi hỗ trợ bạn trong mọi vấn đề kế toán</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 style="margin-bottom: 30px; color: #333;">Thông Tin Liên Hệ</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <h4>Chủ Sở Hữu</h4>
+                            <p>Võ Thị Thu Trang</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Số Điện Thoại</h4>
+                            <p>0937 739 771</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>thutrang.orient@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Giờ Làm Việc</h4>
+                            <p>Thứ 2 - Thứ 6: 8:00 - 17:30<br>Thứ 7: 8:00 - 12:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item zalo-item">
+                        <i class="fab fa-zalo"></i>
+                        <div>
+                            <h4>Chat Zalo</h4>
+                            <p><a href="https://zalo.me/0937739771" style="color: white;" target="_blank">Chat trực tiếp qua Zalo</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 30px; color: #333;">Gửi Tin Nhắn</h3>
+                    <form onsubmit="sendMessage(event)">
+                        <div class="form-group">
+                            <label>Họ và Tên</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Số Điện Thoại</label>
+                            <input type="tel" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Dịch Vụ Quan Tâm</label>
+                            <select style="width: 100%; padding: 15px; border: 2px solid #e1e1e1; border-radius: 10px;">
+                                <option>Kế toán tổng hợp</option>
+                                <option>Khai báo thuế</option>
+                                <option>Thành lập doanh nghiệp</option>
+                                <option>Tư vấn tài chính</option>
+                                <option>Khác</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Tin Nhắn</label>
+                            <textarea rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Gửi Tin Nhắn
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Thu Trang Accounting</h3>
+                    <p>Đối tác tin cậy cho mọi nhu cầu kế toán của bạn</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="https://zalo.me/0937739771" target="_blank"><i class="fab fa-zalo"></i></a>
+                        <a href="mailto:thutrang.orient@gmail.com"><i class="fas fa-envelope"></i></a>
+                        <a href="tel:0937739771"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Dịch Vụ Chính</h3>
+                    <ul style="list-style: none;">
+                        <li>• Kế toán tổng hợp</li>
+                        <li>• Khai báo thuế</li>
+                        <li>• Báo cáo tài chính</li>
+                        <li>• Thành lập doanh nghiệp</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Liên Hệ</h3>
+                    <p><i class="fas fa-user"></i> Võ Thị Thu Trang</p>
+                    <p><i class="fas fa-phone"></i> 0937 739 771</p>
+                    <p><i class="fas fa-envelope"></i> thutrang.orient@gmail.com</p>
+                </div>
+            </div>
+            <div style="text-align: center; padding-top: 20px; border-top: 1px solid #555;">
+                <p>&copy; 2025 Thu Trang Accounting. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Initialize AOS (Animate On Scroll)
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Counter animation for stats
+        function animateCounter(element, target) {
+            let current = 0;
+            const increment = target / 100;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                element.textContent = Math.floor(current);
+            }, 20);
+        }
+
+        // Trigger counter animation when stats section is visible
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-count'));
+                        animateCounter(counter, target);
+                    });
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Chart tabs functionality
+        function showChart(chartId) {
+            // Hide all chart contents
+            document.querySelectorAll('.chart-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all tabs
+            document.querySelectorAll('.chart-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected chart content
+            const selectedChart = document.getElementById(chartId);
+            if (selectedChart) {
+                selectedChart.classList.add('active');
+            }
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        // Scroll animations
+        function checkVisibility() {
+            const elements = document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkVisibility);
+        window.addEventListener('load', checkVisibility);
+
+        // Contact form submission
+        function sendMessage(event) {
+            event.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(event.target);
+            const name = formData.get('name') || event.target.querySelector('input[type="text"]').value;
+            const email = formData.get('email') || event.target.querySelector('input[type="email"]').value;
+            const phone = formData.get('phone') || event.target.querySelector('input[type="tel"]').value;
+            const service = formData.get('service') || event.target.querySelector('select').value;
+            const message = formData.get('message') || event.target.querySelector('textarea').value;
+            
+            // Create message for Zalo
+            const zaloMessage = `Xin chào, tôi là ${name}. 
+📧 Email: ${email}
+📞 SĐT: ${phone}
+🏢 Dịch vụ quan tâm: ${service}
+💬 Tin nhắn: ${message}`;
+            
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(zaloMessage);
+            
+            // Open Zalo chat with pre-filled message
+            window.open(`https://zalo.me/0937739771?message=${encodedMessage}`, '_blank');
+            
+            // Show success message
+            alert('Cảm ơn bạn đã liên hệ! Chúng tôi sẽ phản hồi qua Zalo trong thời gian sớm nhất.');
+            
+            // Reset form
+            event.target.reset();
+        }
+
+        // Add interactive effects to service cards
+        document.addEventListener('DOMContentLoaded', function() {
+            // Enhanced service card interactions
+            const serviceCards = document.querySelectorAll('.service-card');
+            serviceCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-15px) scale(1.02)';
+                    this.style.transition = 'all 0.3s ease';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(-10px) scale(1)';
+                });
+            });
+
+            // Add click-to-copy functionality for phone number
+            const phoneElements = document.querySelectorAll('[href="tel:0937739771"]');
+            phoneElements.forEach(el => {
+                el.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    navigator.clipboard.writeText('0937739771').then(() => {
+                        // Show temporary tooltip
+                        const tooltip = document.createElement('div');
+                        tooltip.textContent = 'Đã copy số điện thoại!';
+                        tooltip.style.cssText = `
+                            position: fixed;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%, -50%);
+                            background: #333;
+                            color: white;
+                            padding: 10px 20px;
+                            border-radius: 5px;
+                            z-index: 10000;
+                            font-size: 14px;
+                        `;
+                        document.body.appendChild(tooltip);
+                        
+                        setTimeout(() => {
+                            document.body.removeChild(tooltip);
+                        }, 2000);
+                    });
+                    
+                    // Also open dialer
+                    window.location.href = 'tel:0937739771';
+                });
+            });
+
+            // Add floating effect to Zalo button
+            const zaloBtn = document.querySelector('.zalo-float');
+            if (zaloBtn) {
+                setInterval(() => {
+                    zaloBtn.style.transform = 'scale(1.1)';
+                    setTimeout(() => {
+                        zaloBtn.style.transform = 'scale(1)';
+                    }, 200);
+                }, 3000);
+            }
+
+            // Add typing effect to hero title
+            const heroTitle = document.querySelector('.hero h1');
+            if (heroTitle) {
+                const text = heroTitle.innerHTML;
+                heroTitle.innerHTML = '';
+                let i = 0;
+                
+                function typeWriter() {
+                    if (i < text.length) {
+                        if (text.charAt(i) === '<') {
+                            // Handle HTML tags
+                            const tagEnd = text.indexOf('>', i);
+                            heroTitle.innerHTML += text.substring(i, tagEnd + 1);
+                            i = tagEnd + 1;
+                        } else {
+                            heroTitle.innerHTML += text.charAt(i);
+                            i++;
+                        }
+                        setTimeout(typeWriter, 50);
+                    }
+                }
+                
+                setTimeout(typeWriter, 1000);
+            }
+
+            // Enhanced mobile menu (if implemented)
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (mobileMenuBtn && navMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    this.querySelector('i').classList.toggle('fa-bars');
+                    this.querySelector('i').classList.toggle('fa-times');
+                });
+            }
+        });
+
+        // Add scroll progress indicator
+        window.addEventListener('scroll', function() {
+            const scrolled = (window.pageYOffset / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+            let progressBar = document.querySelector('.scroll-progress');
+            
+            if (!progressBar) {
+                progressBar = document.createElement('div');
+                progressBar.className = 'scroll-progress';
+                progressBar.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 0%;
+                    height: 3px;
+                    background: linear-gradient(45deg, #ffd700, #ffed4e);
+                    z-index: 9999;
+                    transition: width 0.1s ease;
+                `;
+                document.body.appendChild(progressBar);
+            }
+            
+            progressBar.style.width = scrolled + '%';
+        });
+    </script>
+</body>
+</html>
